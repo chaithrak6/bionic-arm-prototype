@@ -80,3 +80,11 @@ The proposed TENS subsystem must not be connected to a person without appropriat
 - Improve prosthetic hand design.
 - Develop sensory feedback functionality.
 - Improve calibration and response time.
+
+  ## Project Demonstration
+
+### Bionic Arm Prototype – Working Video
+
+Watch the demonstration video below:
+
+[Click here to view the Bionic Arm demonstration](./bionic_arm_prototype2.mp4)
