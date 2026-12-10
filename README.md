@@ -1,90 +1,92 @@
 # bionic-arm-prototype
-EMG-controlled bionic arm prototype with touch sensing and embedded systems-based sensory feedback.
+
+EMG-controlled bionic arm prototype designed to replicate selected human hand movements using muscle signal processing, embedded systems, robotics and sensory feedback.
 
 ## Project Overview
 
-The Bionic Arm Prototype is an embedded systems and electronics project aimed at developing a prosthetic hand that can interpret muscle activity and provide sensory feedback.
+The Bionic Arm project aims to develop a cost-effective prosthetic hand that replicates selected functions of a natural human hand and improves independence for individuals with upper-limb loss.
 
-The system is designed to use Electromyography (EMG) sensors to detect muscle activity, a microcontroller to process signals, and motors or actuators to control hand movements.
+The proposed system uses Electromyography (EMG) signals to detect muscle activity. These signals are processed by a microcontroller to control the movement of the prosthetic hand.
 
-Touch sensors are intended to detect contact with objects and support a sensory feedback mechanism.
+The project also explores touch sensing and sensory feedback to provide information about contact with objects.
 
 ## Hardware Components
 
-- Microcontroller (STM32 / Arduino / ESP32)
-- Rechargeable Li-ion / Li-Po Battery
+- Microcontroller
+- Myo Armband / EMG Sensors
+- EMG Electrodes and Amplifier
+- Servo Motors / Actuators
+- Touch / Pressure Sensors
+- Rechargeable Battery
 - Battery Protection Circuit
 - Flexible PCBs
-- EMG Pads
-- EMG Amplifier
-- TENS Unit (proposed feedback subsystem)
-- Touch Sensors
-- 3D Printed Prosthetic Hand
 - Custom Motherboard (PCB)
-- Servo Motors / Actuators
+- 3D Printed Prosthetic Hand
+- TENS Unit (proposed feedback subsystem)
 
 ## Software and Technologies
 
 - Embedded C / C++
-- MicroPython
-- EMG Signal Processing
+- EMG Signal Acquisition and Processing
+- Convolutional Neural Network (CNN)
+- Machine Learning and Pattern Recognition
+- Microcontroller-based Signal Processing
 - Touch Sensor Data Processing
-- Feedback Calculation Algorithms
 - Calibration Software
-- UART / I2C / SPI Communication Protocols
+- Real-time Motor Control
 
 ## Working Principle
 
-1. **Signal Capture:** EMG pads detect electrical activity associated with muscle contractions.
+1. **EMG Signal Collection:** Muscle activity is captured using EMG sensors, with Myo Armband-based data collection considered for the system.
 
-2. **Signal Processing:** The EMG signals are amplified and processed by the microcontroller.
+2. **Signal Preprocessing:** The collected EMG signals are preprocessed to prepare them for analysis.
 
-3. **Motion Execution:** The controller generates signals to operate motors or actuators and move the prosthetic fingers.
+3. **CNN Model Training:** A 2D Convolutional Neural Network (CNN) is used for EMG pattern recognition and movement classification.
 
-4. **Touch Sensing:** Sensors on the fingers detect physical contact with objects.
+4. **Model Deployment:** The trained and fine-tuned model is compressed and deployed on the microcontroller for on-device processing.
 
-5. **Sensory Feedback:** Touch information is intended to support a feedback mechanism for the user.
+5. **Movement Control:** The microcontroller interprets the recognized muscle activity and controls motors or actuators to perform the corresponding hand movements.
 
-6. **Power Management:** A rechargeable battery and protection circuit provide and manage electrical power.
+6. **Touch Sensing:** Pressure sensors detect contact between the prosthetic hand and objects.
 
-7. **System Integration:** A custom PCB and flexible PCBs connect the electronic subsystems.
+7. **Sensory Feedback:** Touch information is intended to support a feedback mechanism for the user.
 
-8. **Calibration:** Software-based calibration is intended to adjust signal thresholds and movement responses.
+8. **Power Management:** A battery and protection circuit provide and manage power to the system.
 
 ## Project Objectives
 
-- Develop an EMG-controlled prosthetic hand.
-- Implement muscle signal processing.
-- Enable controlled finger movements.
-- Integrate touch sensing.
-- Explore sensory feedback mechanisms.
-- Improve hardware and software integration.
+- Develop an EMG-controlled bionic prosthetic hand.
+- Collect and process muscle activity signals.
+- Implement CNN-based EMG pattern recognition.
+- Deploy a trained model on a microcontroller.
+- Enable real-time prosthetic hand movement control.
+- Integrate touch sensors and explore sensory feedback.
+- Develop a cost-effective prosthetic solution.
 
 ## Project Status
 
 Prototype / Development
 
-More details, circuit diagrams, source code, PCB designs and testing results will be added as the project progresses.
+The project explores EMG signal acquisition, CNN-based pattern recognition, embedded deployment, prosthetic movement control and sensory feedback. Additional implementation details, circuit diagrams, source code, PCB designs and testing results will be added as development progresses.
 
 ## Safety Notice
 
-This is an experimental prototype, not a certified medical device.
+This is an experimental prototype and not a certified medical device.
 
 The proposed TENS subsystem must not be connected to a person without appropriate medical supervision and electrical safety validation. Battery and stimulation circuits require proper safety assessment.
 
 ## Future Improvements
 
-- Improve EMG signal accuracy.
-- Enhance finger movement control.
+- Improve EMG signal accuracy and reliability.
+- Enhance CNN-based gesture recognition.
+- Improve real-time processing and response time.
+- Enhance finger movement and grip control.
 - Optimize power consumption.
-- Improve prosthetic hand design.
-- Develop sensory feedback functionality.
-- Improve calibration and response time.
+- Improve touch sensing and sensory feedback.
+- Develop a more compact and comfortable prosthetic design.
 
-  ## Project Demonstration
+## Project Demonstration
 
 ### Bionic Arm Prototype – Working Video
-
-Watch the demonstration video below:
 
 [Click here to view the Bionic Arm demonstration](./bionic_arm_prototype2.mp4)
